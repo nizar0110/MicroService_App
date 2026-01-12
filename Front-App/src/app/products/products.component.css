@@ -1,0 +1,81 @@
+/* Gradient header */
+.bg-gradient-products {
+  background: linear-gradient(130deg, #0f172a 0%, #1f2937 35%, #1e40af 100%) !important;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.5);
+}
+
+.product-row {
+  transition: all 0.25s ease;
+}
+
+.product-row:hover {
+  background: rgba(15, 23, 42, 0.07);
+  transform: translateX(6px);
+  box-shadow: inset 4px 0 0 #2563eb;
+}
+
+.product-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 14px;
+  background: radial-gradient(circle at 20% 20%, #38bdf8, #0f172a 80%);
+  color: #f8fafc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  box-shadow: 0 6px 18px rgba(37, 99, 235, 0.3);
+}
+
+.price-tag {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #0ea5e9;
+}
+
+.stock-badge {
+  padding: 0.4rem 1rem;
+  border-radius: 999px;
+  font-weight: 600;
+  display: inline-flex;
+  justify-content: center;
+  min-width: 110px;
+  border: 1px solid transparent;
+}
+
+.stock-high {
+  background: rgba(34, 197, 94, 0.15);
+  color: #22c55e;
+  border-color: rgba(34, 197, 94, 0.4);
+}
+
+.stock-medium {
+  background: rgba(245, 158, 11, 0.15);
+  color: #f59e0b;
+  border-color: rgba(245, 158, 11, 0.4);
+}
+
+.stock-low {
+  background: rgba(239, 68, 68, 0.15);
+  color: #ef4444;
+  border-color: rgba(239, 68, 68, 0.4);
+}
+
+.card {
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 20px 45px rgba(15, 23, 42, 0.25);
+  border: 1px solid rgba(15, 23, 42, 0.1);
+}
+
+.card-header {
+  border-bottom: none;
+  background: transparent;
+  color: #cbd5f5;
+  font-weight: 600;
+}
+
+.table-light th i {
+  font-size: 1rem;
+  color: #38bdf8;
+}
